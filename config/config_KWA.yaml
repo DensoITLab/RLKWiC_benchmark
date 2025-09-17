@@ -1,0 +1,11 @@
+num_epochs: 10
+lr_emb: 1.0e-4
+lr_cls: 1.0e-4
+
+text_embedding_dim: 384
+cause_embed_dim: 16
+app_embed_dim: 16
+
+loss_type: BCE  # BCE/BCEw/Focal
+
+auto_thres: true
