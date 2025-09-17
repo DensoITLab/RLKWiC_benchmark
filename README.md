@@ -40,14 +40,21 @@ data
     └── Scores.csv
 ```
 
+`change directory to data`
 1. **Convert the label file**  
-   - Script: `comb_order_recom.py`  
-   - Output: `recommendations_ordered.json`
+   - Script: `python comb_order_recom.py`  
+   - Output: `label/recommendations_ordered.json`
 2. **Convert CSV files to JSON**  
-   - Script: `make_data.sh`  
-   - Output: `json_files`
+   - Script: `bash comb_json.sh`  
+   - Output: `p*/json_files`
 3. **Generate metadata**  
-   - Script: `make_metadata.py`
+   - Script: `python make_metadata.py`
+   - Output: `metadata.json`
+
+`change directory to data/label`
+- For task3, prepare dbpedia abstract.
+   - Script `python dbpedia_abstract.py`
+   - Output: `entity_abstract.json`
 
 ---
 
