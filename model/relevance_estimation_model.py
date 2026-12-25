@@ -50,7 +50,7 @@ class SimilarityScorer(nn.Module):
         v = torch.cat([a, b, torch.abs(a - b), a * b], dim=-1)
         return self.fc(v)
     
-    def get_paramm(self):
+    def get_param(self):
         return self.fc
 
 
